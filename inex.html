@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de tareas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><h1>Lista de tareas</h1></header>
+    <div class="linea"></div>
+    <section>
+      <div class="form">
+        <form action="" id="listaDeTareas">
+          <input
+            type="text"
+            id="nombreDeLaTarea"
+            placeholder="Escribe una tarea"
+          />
+          <label for="decicion">Completada?</label>
+          <input type="checkbox" id="decicion" />
+          <button type="submit">Agregar tarea</button>
+        </form>
+      </div>
+      <div class="tareas">
+        <h2>Lista de tareas completadas</h2>
+        <div class="linea"></div>
+        <ul id="listaDeTareasCompletadas"></ul>
+        <br />
+        <h2>Lista de tareas Pendientes</h2>
+        <div class="linea"></div>
+        <ul id="listaDeTareasPendientes"></ul>
+      </div>
+    </section>
+  </body>
+  <script src="script.js"></script>
+</html>
